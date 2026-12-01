@@ -183,7 +183,7 @@ img, embed, object, video{ max-width: 100%; }
 [3]:https://blog.atolcd.com/adaptive-design-versus-responsive-design/
 [4]:https://www.netguru.com/blog/improve-web-app-performace
 [6]:https://webdesignerwall.com/tutorials/responsive-design-in-3-steps
-[7]:https://developer.mozilla.org/fr/docs/CSS/Media_queries
+[7]:https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Media_queries/Using
 [8]:https://lukeplant.me.uk/blog/posts/you-can-stop-using-user-scalable-no-and-maximum-scale-1-in-viewport-meta-tags-now/
 [9]:https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/UsingtheViewport/UsingtheViewport.html
 [10]:https://www.smashingmagazine.com/2014/05/14/responsive-images-done-right-guide-picture-srcset/
