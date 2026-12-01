@@ -116,7 +116,6 @@ CA : Autorité de certification - VA : Autorité de validation - RA : Autorité 
 * [Faux Certificat][8]
 * Autorités de certification :
 	* [Let's Encrypt][15]
-	* [CA Cert][9]
 	* [SSLforFree][10]
 * Différences TLS / SSH : [Snailbook][13], [StackExchange][14]
 
@@ -130,7 +129,6 @@ CA : Autorité de certification - VA : Autorité de validation - RA : Autorité 
 [6]:http://www.sebsauvage.net/comprendre/ssl/
 [7]:https://www.eventhelix.com/networking/SSL.pdf
 [8]:https://www.win.tue.nl/hashclash/rogue-ca/
-[9]:http://www.cacert.org/
 [10]:https://www.sslforfree.com/
 [11]:https://www.verisign.com/?dmn=www.verisign.ch
 [12]:https://www.thawte.com/
