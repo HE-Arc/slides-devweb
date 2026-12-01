@@ -237,7 +237,7 @@ _microdata_ (Schema.org), RDFa ou JSON-LD. Les microformats sont notamment utili
 [2]:https://www.makeuseof.com/tag/14-other-ways-to-use-rss-feeds/
 [3]:https://en.wikipedia.org/wiki/Comparison_of_feed_aggregators
 [4]:https://validator.w3.org/feed/
-[5]:https://www.feedvalidator.org/
+[5]:https://feeder.co/rss-feed-validator
 [6]:https://www.xul.fr/xml-rss.html
 [7]:https://www.rssboard.org/rss-specification
 [8]:https://tools.ietf.org/html/rfc4287
