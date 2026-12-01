@@ -176,7 +176,7 @@
 
 * Références
 	* [SOAP][19], [WSDL][20], [REST][24]
-	* [Des services web RESTful][25], [Une apologie de REST][26] (recommandés)
+	* [Une apologie de REST][26], [REST: Architecture orientée ressource][25] 
 	* [REST et architectures orientées service][27], [Présentation ROA][28]
 	* [The RESTful cookbook][29], How important is [HATEOAS][31] (stack overflow)
 * Exemples de services web :
@@ -199,7 +199,6 @@
 [8]:https://www.netvibes.com/fr/explorer/dashboard-of-things
 [9]:https://en.wikipedia.org/wiki/List_of_web_service_specifications
 [10]:https://www.w3schools.com/xml/xml_soap.asp
-
 [12]:https://www.w3schools.com/xml/xml_wsdl.asp
 [13]:https://web.archive.org/web/20251011130223/https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
 [14]:https://fr.wikipedia.org/wiki/Roy_Fielding
@@ -210,13 +209,12 @@
 [19]:https://www.w3.org/TR/soap/
 [20]:https://www.w3.org/2002/ws/desc/
 [21]:https://mimetype.io/all-types
-
 [24]:https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
-[25]:https://larlet.fr/david/biologeek/archives/20070629-architecture-orientee-ressource-pour-faire-des-services-web-restful/
+[25]:https://www.loicmathieu.fr/wordpress/fr/informatique/rest-architecture-orientee-ressource/
 [26]:https://web.archive.org/web/20160310205502/http://home.ccil.org/~cowan/restws.pdf
 [27]:https://www.figer.com/Publications/SOA.htm
 [28]:https://fr.slideshare.net/samijaber/symposium-dng-2008-roa
-[29]:https://restcookbook.com/
+[29]:https://www.rest-cookbook.com/
 [31]:https://stackoverflow.com/questions/20335967/how-useful-important-is-rest-hateoas-maturity-level-3
 [32]:https://developers.google.com/products/
 [33]:https://developer.yahoo.com/everything.html
@@ -224,7 +222,6 @@
 [35]:https://dev.twitter.com/overview/api
 [37]:https://apiary.io/
 [38]:https://hoppscotch.io/
-[39]:https://ping-api.com/
 [40]:https://testsigma.com/blog/postman-alternatives/
 [41]:https://developer.spotify.com/
 
