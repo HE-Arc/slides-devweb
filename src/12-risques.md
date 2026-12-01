@@ -157,7 +157,7 @@ SELECT login, password FROM user INTO DUMPFILE 'www/exploit.txt'
 
 # Mots de passe
 * 30% of users have a password from the top 10'000 ([source][5])
-* Our passwords habits [revealed][19]
+* [82% of Internet users][19] have dangerous password behaviors
 * xkcd's [password strength][6]
 * 2017 : [NIST 800-63-3][21] suivi par la [NCSC][22]
 	* Mots de passe longs plutôt qu’avec des caractères spéciaux
@@ -243,7 +243,6 @@ SELECT login, password FROM user INTO DUMPFILE 'www/exploit.txt'
 	* WebAuthn : [w3c][36], [MDN][37]
 * Exemples, explications
 	* [Présentation XSS et CSRF][11] en français
-	* [Protection CSRF][12] en français
 * Utilitaires, tutos, exercices
 	* [Juice Shop][43]
  	* [Web Goat][13]
@@ -259,17 +258,16 @@ SELECT login, password FROM user INTO DUMPFILE 'www/exploit.txt'
 [6]:https://xkcd.com/936/
 [7]:https://hacks.mozilla.org/2014/10/passwordless-authentication-secure-simple-and-fast-to-deploy/
 [8]:https://hackertarget.com/cowrie-honeypot-analysis-24hrs/
-[9]:https://www.owasp.org/index.php/Category:OWASP_Top_Ten_Project
+[9]:https://top10.owasp.org/
 [10]:https://www.owasp.org/
 [11]:https://www.journaldunet.com/solutions/dsi/1209139-comment-eviter-les-failles-cross-site-scripting-xss/
-[12]:https://www.apprendre-php.com/tutoriels/tutoriel-39-introduction-aux-cross-site-request-forgeries-ou-sea-surf.html
 [13]:https://www.owasp.org/index.php/Webgoat
 [14]:https://www.insecurelabs.org/task
 [15]:https://google-gruyere.appspot.com/
 [16]:https://cheatsheetseries.owasp.org/cheatsheets/NPM_Security_Cheat_Sheet.html
 [17]:https://owasp.org/www-project-mobile-top-10/
 [18]:https://www.owasp.org/images/5/57/OWASP_Proactive_Controls_2.pdf
-[19]:https://visual.ly/our-password-habits-revealed
+[19]:https://allaboutcookies.org/password-users-behavior-survey
 [20]:https://www.shodan.io/
 [21]:https://pages.nist.gov/800-63-3/
 [22]:https://www.ncsc.gov.uk/guidance/password-guidance-simplifying-your-approach
@@ -292,7 +290,7 @@ SELECT login, password FROM user INTO DUMPFILE 'www/exploit.txt'
 [39]:https://onlineunicodetools.com/spoof-unicode-text
 [40]:https://owasp.org/Top10/#methodology
 [41]:https://www.first.org/cvss/calculator/3.0
-[42]:https://cwe.mitre.org/top25/archive/2022/2022_cwe_top25.html
+[42]:https://cwe.mitre.org/top25/index.html
 [43]:https://owasp.org/www-project-juice-shop/
 [44]:https://cheatsheetseries.owasp.org/
 [45]:https://www.google.com/search?q=ipviking
